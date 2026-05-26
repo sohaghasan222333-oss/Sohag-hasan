@@ -1,0 +1,6 @@
+{
+  "name": "FF Point Table",
+  "description": "Create, save and export beautiful Free Fire tournament leaderboards with custom team logos, stats auto-calculations, and dark esports neon styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
